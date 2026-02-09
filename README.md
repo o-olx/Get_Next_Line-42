@@ -45,4 +45,5 @@ Cette fonction lit le contenu d’un descripteur de fichier et renvoie une ligne
 ## 🫐 Auteur
 
 * Océane (ocviller)
+* Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
