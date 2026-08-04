@@ -1,4 +1,4 @@
-# get\_next\_line - 42
+# get\_next\_line - 42 | [FRENCH VERSION] _english below_
 
 ## 📚 Description
 
@@ -47,3 +47,56 @@ Cette fonction lit le contenu d’un descripteur de fichier et renvoie une ligne
 * Océane (ocviller)
 * Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
+
+---
+
+# get_next_line - 42 | [ENGLISH VERSION]
+
+## 📚 Description
+
+`get_next_line` is a fundamental project from the 42 curriculum that consists of implementing a function capable of reading a file one line at a time. This project provides a deeper understanding of memory management, system calls such as `read()`, and dynamic buffer handling.
+
+---
+
+## 🔧 Main Function
+
+```c
+char *get_next_line(int fd);
+```
+
+This function reads the contents of a file descriptor and returns one complete line per call until the end of the file is reached or an error occurs.
+
+---
+
+## 🧪 Features
+
+* Reads data in chunks using a buffer defined by `BUFFER_SIZE`
+* Returns one complete line, including the trailing `\n` (except for the last line if it does not end with a newline)
+* Uses dynamic memory allocation to reconstruct lines
+* Uses a static variable to preserve the reading state between function calls
+* Handles errors such as invalid file descriptors or failed `read()` calls
+
+---
+
+## 📦 Main Files
+
+* `get_next_line.c` : Main reading and line extraction logic
+* `get_next_line_utils.c` : Utility functions (`strlen`, `strchr`, etc.)
+* `get_next_line.h` : Function prototype and required includes
+
+---
+
+## 🖼️ Project Grade
+
+<p align="center">
+ <img width="199" height="169" alt="image" src="https://github.com/user-attachments/assets/5d1708a5-fc33-4d29-893c-405e83ab0581" />
+</p>
+
+---
+
+## 🫐 Author
+
+* Océane (ocviller)
+* March 2025 Piscine
+* Project completed at 42 Paris in 2025
+
